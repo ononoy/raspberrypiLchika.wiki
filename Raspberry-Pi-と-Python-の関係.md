@@ -2,3 +2,4 @@
 
 Python のバージョンは、現時点で最新の Python3 を使います。
 ＊参考：Python 公式サイト
+https://www.python.org/
